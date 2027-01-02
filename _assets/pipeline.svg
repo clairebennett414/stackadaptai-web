@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#64efff"/><stop offset=".45" stop-color="#066fff"/><stop offset="1" stop-color="#2520bb"/></linearGradient>
+<g id="plane"><path d="M56 172 280 60 504 172v9L280 293 56 181Z" fill="#0632a4"/><path d="M56 172 280 60 504 172 280 284Z" fill="url(#a)" stroke="#82ddff"/></g></defs>
+<use href="#plane" y="58"/><use href="#plane" y="4" opacity=".84"/><use href="#plane" y="-48" opacity=".9"/>
+<g stroke="white" fill="none" stroke-width="8"><path d="m186 133 63-31 45 21 73-36m-38 0h38v20"/></g></svg>
